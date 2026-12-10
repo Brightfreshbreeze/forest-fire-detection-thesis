@@ -1,0 +1,7 @@
+
+path: C:/Users/86188/Desktop/任务/毕业论文/dataset
+train: train/images
+val: val/images
+test: test/images
+nc: 2
+names: ['NoFire', 'Fire']

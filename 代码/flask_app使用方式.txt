@@ -1,0 +1,4 @@
+在v8环境终端下输入
+conda activate yolov8
+cd C:\fire_ds
+python flask_app.py
